@@ -6,9 +6,13 @@
 
 A growing collection of programming solutions focused on algorithmic thinking, efficient problem-solving, and mastering core computer science concepts.
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Syntrojex/)
-[![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+<div align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <a href="https://leetcode.com/u/Syntrojex/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+</div>
 
 </div>
 
@@ -16,11 +20,11 @@ A growing collection of programming solutions focused on algorithmic thinking, e
 
 ## 📌 About
 
-This repository contains my **LeetCode problem solutions implemented in C++**, organized by data structures, algorithms, and problem-solving topics.
+This repository contains my LeetCode problem-solving journey, featuring solutions primarily written in **C++**, along with additional problems solved using **Dart**.
 
-The goal is to strengthen programming fundamentals, develop optimized approaches, and build a deeper understanding of how algorithms work.
+Solutions are organized around data structures, algorithms, and core problem-solving concepts, making the repository useful for learning, revision, and technical interview preparation.
 
-Each category is maintained separately to make solutions easier to explore, review, and revisit during coding practice and technical interview preparation.
+My practice focuses on understanding different approaches, improving algorithmic thinking, and writing clean and efficient code.
 
 ---
 
@@ -66,16 +70,12 @@ Each category is maintained separately to make solutions easier to explore, revi
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Languages & Tools
 
-<div align="center">
-
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-</div>
+- **C++** — Primary language for data structures and algorithm implementations.
+- **Dart** — Additional LeetCode problem-solving practice.
+- **LeetCode** — Coding challenges and algorithmic practice.
+- **Git & GitHub** — Version control and solution management.
 
 ---
 
