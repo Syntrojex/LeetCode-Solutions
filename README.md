@@ -28,7 +28,9 @@ Each category is maintained separately to make solutions easier to explore, revi
 
 <div align="center">
 
-[![Syntrojex LeetCode](https://img.shields.io/badge/Visit%20My%20LeetCode%20Profile-Syntrojex-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Syntrojex/)
+<a href="https://leetcode.com/u/Syntrojex/">
+  <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="80"/>
+</a>
 
 **Username:** [@Syntrojex](https://leetcode.com/u/Syntrojex/)
 
