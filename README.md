@@ -2,17 +2,17 @@
 
 # 💻 LeetCode Solutions
 
-### Data Structures & Algorithms in C++
+### Data Structures & Algorithms | C++ • Dart • Bash
 
-A growing collection of programming solutions focused on algorithmic thinking, efficient problem-solving, and mastering core computer science concepts.
+A growing collection of LeetCode solutions focused on algorithmic thinking, data structures, problem-solving techniques, and programming across multiple languages.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <a href="https://leetcode.com/u/Syntrojex/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-</div>
+<a href="https://leetcode.com/u/Syntrojex/">
+  <img src="https://img.shields.io/badge/LeetCode-Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
+</a>
+
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
 
 </div>
 
@@ -20,11 +20,13 @@ A growing collection of programming solutions focused on algorithmic thinking, e
 
 ## 📌 About
 
-This repository contains my LeetCode problem-solving journey, featuring solutions primarily written in **C++**, along with additional problems solved using **Dart**.
+This repository is a collection of my **LeetCode problem solutions**, primarily implemented in C++, alongside solutions written in Dart and Bash.
 
-Solutions are organized around data structures, algorithms, and core problem-solving concepts, making the repository useful for learning, revision, and technical interview preparation.
+It covers a broad range of Data Structures and Algorithms, from fundamental array operations and linked lists to advanced tree structures, graph algorithms, string manipulation, and dynamic programming.
 
-My practice focuses on understanding different approaches, improving algorithmic thinking, and writing clean and efficient code.
+Solutions are organized into dedicated topic-based directories, making the repository easier to navigate, maintain, and use for revision.
+
+The goal is to improve algorithmic thinking, explore different approaches, understand complexity, and develop efficient problem-solving skills through consistent practice.
 
 ---
 
@@ -42,51 +44,72 @@ My practice focuses on understanding different approaches, improving algorithmic
 
 ---
 
+## 🛠️ Programming Languages
+
+| Language | Usage |
+|:---|:---|
+| **C++** | Primary language for data structures, algorithms, and problem-solving. |
+| **Dart** | Additional solutions and algorithmic practice. |
+| **Bash** | Shell scripting challenges and command-line problem solving. |
+
+---
+
 ## 📂 Repository Structure
 
-| Category | Topics Covered |
+| Directory | Topics & Concepts |
 |:---|:---|
-| [Array](./Array/) | Two Pointers, Sliding Window, Binary Search, Sorting, Intervals, Kadane's Algorithm |
-| [Hashmaps](./Hashmaps/) | Hash Tables, Frequency Counting, Fast Lookup |
-| [Linked Lists](./Linked%20Lists/) | Reversal, Cycle Detection, Fast & Slow Pointers, Merging |
-| [Stack](./Stack/) | Monotonic Stack, Expression Evaluation, Stack Operations |
-| [Heap](./Heap/) | Priority Queues, Kth Largest Element |
-| [Trees](./Trees/) | Binary Trees, BST, Tree Traversals, LCA, Tree Construction |
+| [Array](./Array/) | Array Manipulation, Two Pointers, Sliding Window, Binary Search, Sorting, Intervals |
+| [Bash](./Bash/) | Shell Scripting, Text Processing, File Operations, Command-Line Utilities |
 | [Graphs](./Graphs/) | Graph Traversal, BFS, DFS, Connectivity, Graph Algorithms |
-| [Maths](./Maths/) | Mathematical Algorithms, Exponentiation |
-| [Extras](./Extras/) | Bit Manipulation, Matrix Traversal, Number Theory, Dynamic Programming |
+| [Hashmaps](./Hashmaps/) | Hash Tables, Frequency Counting, Efficient Lookup |
+| [Heap](./Heap/) | Priority Queues, Heap Operations, Kth Largest Element |
+| [Linked Lists](./Linked%20Lists/) | Reversal, Cycle Detection, Fast & Slow Pointers, Merging |
+| [Maths](./Maths/) | Mathematical Algorithms, Exponentiation, Number Problems |
+| [Problem Solving](./Problem%20Solving/) | Dynamic Programming, Matrix Problems, Recursion, Backtracking, Bit Manipulation |
+| [Stack](./Stack/) | Stack Operations, Monotonic Stack, Expression Evaluation, Parentheses |
+| [Strings](./Strings/) | String Manipulation, Substring Problems, Pattern Matching |
+| [Trees](./Trees/) | Binary Trees, BST, Tree Traversals, Tree Construction, Lowest Common Ancestor |
 
 ---
 
-## 🧠 Problem-Solving Areas
+## 🧠 Core Concepts
 
-- **Arrays & Searching:** Array manipulation, binary search, two pointers, sliding window, and interval problems.
-- **Linked Lists:** Pointer manipulation, reversal, cycle detection, and recursive solutions.
-- **Trees & BSTs:** Tree traversal, searching, validation, construction, and lowest common ancestor.
-- **Graphs:** Graph traversal, BFS, DFS, and fundamental graph algorithms.
-- **Stacks & Heaps:** Stack-based problem solving, monotonic stacks, priority queues, and expression evaluation.
-- **Hashing:** Hash maps, efficient lookups, and frequency-based techniques.
-- **Mathematics:** Mathematical operations, number theory, and bit manipulation.
+### Data Structures
+- Arrays and Hash Tables
+- Linked Lists
+- Stacks and Heaps
+- Binary Trees and Binary Search Trees
+- Graphs
 
----
+### Algorithms & Techniques
+- Binary Search and Sorting
+- Two Pointers and Sliding Window
+- Breadth-First Search (BFS)
+- Depth-First Search (DFS)
+- Fast and Slow Pointers
+- Tree Traversal Algorithms
+- Dynamic Programming
+- Recursion and Backtracking
+- Greedy Techniques
+- Bit Manipulation
 
-## 🛠️ Languages & Tools
+### Problem-Solving Domains
+- Array and String Manipulation
+- Matrix Operations
+- Mathematical Problems
+- Substring and Pattern Matching
+- Shell Scripting
+- Algorithm Optimization
 
-- **C++** — Primary language for data structures and algorithm implementations.
-- **Dart** — Additional LeetCode problem-solving practice.
-- **LeetCode** — Coding challenges and algorithmic practice.
-- **Git & GitHub** — Version control and solution management.
-
----
-
-## 🎯 Goals
+## 🎯 Repository Goals
 
 - Strengthen Data Structures and Algorithms fundamentals.
-- Practice different approaches to solving programming problems.
+- Practice problem-solving across multiple programming languages.
+- Explore alternative approaches to algorithmic challenges.
 - Understand time and space complexity.
-- Write clean, readable, and efficient C++ solutions.
-- Improve logical thinking and algorithmic problem-solving.
-- Build consistency in coding practice and technical interview preparation.
+- Write clean, readable, and efficient solutions.
+- Maintain a structured collection for continuous learning and revision.
+- Build consistency for technical interviews and competitive programming.
 
 ---
 
